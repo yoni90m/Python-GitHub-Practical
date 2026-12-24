@@ -2,8 +2,9 @@
 
 
 def add(a, b):
-    """Return the sum of two numbers."""
-    return a + b
+    """Return the addition result of a and b (updated in branch-two)."""
+    result = a + b
+    return result
 
 
 def multiply(a, b):
