@@ -1,4 +1,4 @@
-"""Basic arithmetic function for addition."""
+"""Basic arithmetic functions for addition and multiplication."""
 
 
 def add(a, b):
@@ -6,5 +6,11 @@ def add(a, b):
     return a + b
 
 
+def multiply(a, b):
+    """Return the product of two numbers."""
+    return a * b
+
+
 if __name__ == "__main__":
     print("2 + 3 =", add(2, 3))
+    print("4 * 5 =", multiply(4, 5))
