@@ -2,7 +2,7 @@
 
 
 def add(a, b):
-    """Return the sum of two numbers."""
+    """Return the sum of two numbers (updated in branch-one)."""
     return a + b
 
 
