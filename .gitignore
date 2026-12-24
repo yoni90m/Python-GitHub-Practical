@@ -1,0 +1,19 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# pytest cache
+.pytest_cache/
+
+# Visual Studio Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
